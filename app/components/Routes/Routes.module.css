@@ -1,0 +1,464 @@
+/* Routes Section */
+.routesSection {
+  background-color: #F8F8F8;
+  padding: 4rem 0;
+}
+
+/* Our Routes Badge */
+.routesBadge {
+  margin-bottom: 1rem;
+}
+
+.badgeText {
+  display: inline-block;
+  background-color: #F99F47;
+  color: #FFFFFF;
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Main Heading */
+.mainHeading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222222;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Description */
+.description {
+  font-size: 1rem;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Route Card */
+.routeCard {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  border: 2px solid #E0E0E0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.popularCard {
+  border-color: #F99F47;
+}
+
+.routeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Popular Badge */
+.popularBadge {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background-color: #F99F47;
+  color: #FFFFFF;
+  padding: 0.3rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  z-index: 1;
+}
+
+/* Route Display */
+.routeDisplay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  gap: 0.5rem;
+}
+
+.locationItem {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.locationIcon {
+  color: #F99F47;
+  font-size: 1.1rem;
+}
+
+.cityName {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222222;
+}
+
+.arrowIcon {
+  color: #F99F47;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* Separator */
+.separator {
+  height: 1px;
+  background-color: #E0E0E0;
+  margin: 1rem 0;
+}
+
+/* Details Row */
+.detailsRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.detailItem {
+  flex: 1;
+  text-align: center;
+}
+
+.detailValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 0.3rem;
+}
+
+.detailLabel {
+  font-size: 0.9rem;
+  color: #666666;
+}
+
+/* Book Button */
+.bookBtn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: none;
+  width: 100%;
+  color: #FFFFFF;
+}
+
+.bookBtnPopular {
+  background: linear-gradient(135deg, #F99F47 0%, #FFC107 100%);
+}
+
+.bookBtnPopular:hover {
+  background: linear-gradient(135deg, #e88f37 0%, #e6b006 100%);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(249, 159, 71, 0.4);
+}
+
+.bookBtnRegular {
+  background-color: #222D3A;
+}
+
+.bookBtnRegular:hover {
+  background-color: #1a232d;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 45, 58, 0.4);
+}
+
+.bookBtn:active {
+  transform: translateY(0);
+}
+
+/* Services Section */
+.servicesSection {
+  margin-top: 4rem;
+}
+
+.servicesHeading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222222;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Service Card */
+.serviceCard {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Service Icon Wrapper */
+.serviceIconWrapper {
+  width: 80px;
+  height: 80px;
+  background-color: #FFE0B2;
+  border: 2px solid #F99F47;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.serviceIcon {
+  color: #F99F47;
+  font-size: 2rem;
+}
+
+/* Service Title */
+.serviceTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 0.5rem;
+}
+
+/* Service Description */
+.serviceDescription {
+  font-size: 0.9rem;
+  color: #666666;
+  margin: 0;
+}
+
+/* CTA Wrapper */
+.ctaWrapper {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+/* CTA Button */
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #F99F47 0%, #FFC107 100%);
+  color: #FFFFFF;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(249, 159, 71, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  background: linear-gradient(135deg, #e88f37 0%, #e6b006 100%);
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(249, 159, 71, 0.4);
+}
+
+.ctaButton:active {
+  transform: translateY(-1px);
+}
+
+/* Responsive Styles */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .mainHeading {
+    font-size: 2rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .detailValue {
+    font-size: 1.3rem;
+  }
+
+  .servicesHeading {
+    font-size: 1.3rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .routesSection {
+    padding: 3rem 0;
+  }
+
+  .mainHeading {
+    font-size: 1.75rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+    padding: 0 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .badgeText {
+    font-size: 0.8rem;
+    padding: 0.35rem 1rem;
+  }
+
+  .routeCard {
+    padding: 1.25rem;
+  }
+
+  .cityName {
+    font-size: 0.95rem;
+  }
+
+  .detailValue {
+    font-size: 1.2rem;
+  }
+
+  .detailLabel {
+    font-size: 0.85rem;
+  }
+
+  .bookBtn {
+    font-size: 0.95rem;
+    padding: 0.7rem 1.25rem;
+  }
+
+  .servicesSection {
+    margin-top: 3rem;
+  }
+
+  .servicesHeading {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .serviceCard {
+    padding: 1.5rem;
+  }
+
+  .serviceIconWrapper {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 1.25rem;
+  }
+
+  .serviceIcon {
+    font-size: 1.75rem;
+  }
+
+  .serviceTitle {
+    font-size: 1rem;
+  }
+
+  .serviceDescription {
+    font-size: 0.85rem;
+  }
+
+  .ctaButton {
+    font-size: 1rem;
+    padding: 0.9rem 2rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .routesSection {
+    padding: 2.5rem 0;
+  }
+
+  .mainHeading {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .routeDisplay {
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .locationItem {
+    flex: 1 1 45%;
+  }
+
+  .arrowIcon {
+    flex: 0 0 100%;
+    text-align: center;
+    transform: rotate(90deg);
+    margin: 0.5rem 0;
+  }
+
+  .cityName {
+    font-size: 0.9rem;
+  }
+
+  .detailValue {
+    font-size: 1.1rem;
+  }
+
+  .detailLabel {
+    font-size: 0.8rem;
+  }
+
+  .bookBtn {
+    font-size: 0.9rem;
+    padding: 0.65rem 1rem;
+  }
+
+  .servicesHeading {
+    font-size: 1.1rem;
+  }
+
+  .serviceCard {
+    padding: 1.25rem;
+  }
+
+  .serviceIconWrapper {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 1rem;
+  }
+
+  .serviceIcon {
+    font-size: 1.5rem;
+  }
+
+  .serviceTitle {
+    font-size: 0.95rem;
+  }
+
+  .serviceDescription {
+    font-size: 0.8rem;
+  }
+
+  .ctaButton {
+    font-size: 0.95rem;
+    padding: 0.85rem 1.75rem;
+    width: 100%;
+    max-width: 100%;
+  }
+}

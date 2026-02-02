@@ -1,0 +1,471 @@
+/* Hero Section Styles */
+.heroSection {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("/herobg.png") center/cover no-repeat;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0.6) 50%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+  z-index: 1;
+}
+
+.heroContent {
+  animation: fadeInUp 1s ease-out;
+  z-index: 2;
+  position: relative;
+}
+
+/* Trust Indicator */
+.trustIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.stars {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.stars i {
+  color: #ff6b35;
+  font-size: 1.1rem;
+}
+
+.heroTitle {
+  font-size: 3.8rem;
+  font-weight: 900;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.heroSubtitle {
+  font-size: 3rem;
+  color: #ff6b35;
+  margin-bottom: 1.5rem;
+  font-weight: 900;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.heroBenefits {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.98);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.heroText {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 2.5rem;
+  line-height: 1.8;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CTA Buttons */
+.ctaContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnCallHero {
+  background: #ff6b35;
+  color: white !important;
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+  min-width: 280px;
+  justify-content: center;
+}
+
+.btnCallHero:hover {
+  background: #e55a2b;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(255, 107, 53, 0.6);
+  color: white !important;
+}
+
+.btnWhatsappHero {
+  background: #25d366;
+  color: white !important;
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+  min-width: 280px;
+  justify-content: center;
+}
+
+.btnWhatsappHero:hover {
+  background: #20ba5a;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+  color: white !important;
+}
+
+.btnIcon {
+  font-size: 1.3rem;
+}
+
+/* Trust Badges */
+.trustBadges {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.badgeItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  min-width: 180px;
+}
+
+.badgeIcon {
+  font-size: 1.8rem;
+  color: white;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.availableText {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Scroll Indicator */
+.scrollIndicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 60px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: bounce 2s infinite;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.scrollIndicator i {
+  color: white;
+  font-size: 1.5rem;
+  animation: scrollDown 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-5px);
+  }
+}
+
+@keyframes scrollDown {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0.3;
+    transform: translateY(10px);
+  }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design - Tablets */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .heroTitle {
+    font-size: 3.2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 2.5rem;
+  }
+
+  .heroBenefits {
+    font-size: 1.2rem;
+  }
+
+  .btnCallHero,
+  .btnWhatsappHero {
+    min-width: 240px;
+    padding: 1.1rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+/* Responsive Design - Tablets */
+@media (max-width: 991px) {
+  .heroSection {
+    min-height: 90vh;
+    padding-top: 100px;
+    padding-bottom: 60px;
+  }
+
+  .trustIndicator {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .stars i {
+    font-size: 1rem;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 2rem;
+  }
+
+  .heroBenefits {
+    font-size: 1.1rem;
+  }
+
+  .heroText {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .btnCallHero,
+  .btnWhatsappHero {
+    min-width: 220px;
+    padding: 1rem 1.8rem;
+    font-size: 1rem;
+  }
+
+  .ctaContainer {
+    gap: 1rem;
+  }
+
+  .trustBadges {
+    gap: 1.5rem;
+  }
+
+  .badgeItem {
+    min-width: 160px;
+    padding: 0.8rem 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .badgeIcon {
+    font-size: 1.5rem;
+  }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 768px) {
+  .heroSection {
+    min-height: 85vh;
+    padding-top: 90px;
+    padding-bottom: 50px;
+  }
+
+  .trustIndicator {
+    font-size: 0.85rem;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+  }
+
+  .heroBenefits {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .heroText {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .btnCallHero,
+  .btnWhatsappHero {
+    min-width: 100%;
+    padding: 1rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .ctaContainer {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .trustBadges {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .badgeItem {
+    width: 100%;
+    min-width: auto;
+    flex-direction: row;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+  }
+
+  .availableText {
+    font-size: 0.9rem;
+  }
+
+  .scrollIndicator {
+    bottom: 20px;
+    width: 35px;
+    height: 50px;
+  }
+
+  .scrollIndicator i {
+    font-size: 1.2rem;
+  }
+}
+
+/* Responsive Design - Small Mobile */
+@media (max-width: 576px) {
+  .heroSection {
+    min-height: 80vh;
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+
+  .trustIndicator {
+    font-size: 0.8rem;
+  }
+
+  .stars i {
+    font-size: 0.9rem;
+  }
+
+  .heroTitle {
+    font-size: 1.6rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.3rem;
+  }
+
+  .heroBenefits {
+    font-size: 0.9rem;
+  }
+
+  .heroText {
+    font-size: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .btnCallHero,
+  .btnWhatsappHero {
+    padding: 0.9rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .badgeItem {
+    font-size: 0.85rem;
+    padding: 0.7rem 0.9rem;
+  }
+
+  .badgeIcon {
+    font-size: 1.3rem;
+  }
+
+  .availableText {
+    font-size: 0.85rem;
+  }
+
+  .scrollIndicator {
+    bottom: 15px;
+    width: 30px;
+    height: 45px;
+  }
+}

@@ -1,0 +1,573 @@
+/* Navbar Custom Styles */
+.navbarCustom {
+  background: rgba(0, 0, 0, 0.3) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  z-index: 9999 !important;
+  padding: 0.75rem 0;
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+
+/* Override Bootstrap default navbar brand styles */
+.navbarCustom .navbar-brand {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  margin-right: 0 !important;
+  padding: 0 !important;
+}
+
+.navbarCustom.scrolled {
+  background: rgba(0, 0, 0, 0.85) !important;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  padding: 0.5rem 0;
+}
+
+.navbarBrand {
+  font-weight: 600;
+  color: white !important;
+  text-decoration: none !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.75rem;
+  transition: opacity 0.3s ease;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.navbarBrand:hover {
+  opacity: 0.9;
+  color: white !important;
+}
+
+.brandIconWrapper {
+  width: 45px !important;
+  height: 45px !important;
+  background: #ff6b35 !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.brandIconWrapper i {
+  color: white !important;
+  font-size: 1.3rem !important;
+  display: inline-block !important;
+  visibility: visible !important;
+}
+
+.brandText {
+  display: flex !important;
+  flex-direction: column !important;
+  line-height: 1.2;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.brandName {
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+  color: white !important;
+  line-height: 1.2;
+  display: block !important;
+  visibility: visible !important;
+}
+
+.brandSubtext {
+  font-size: 0.75rem !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 400 !important;
+  line-height: 1.2;
+  margin-top: 2px;
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Navbar Nav - Ensure items display */
+.navbarNav {
+  display: flex !important;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+/* Ensure nav items are visible on desktop */
+@media (min-width: 992px) {
+  .navbarCollapse {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+  }
+
+  .navbarNav {
+    width: 100%;
+    justify-content: flex-end;
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .nav-item {
+    display: list-item !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .nav-link {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+.navLink {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: white !important;
+  transition: all 0.3s ease;
+  margin: 0 0.2rem;
+  padding: 0.4rem 0.6rem !important;
+  border-radius: 5px;
+  position: relative;
+  white-space: nowrap;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+}
+
+.navLink:hover {
+  color: #ff6b35 !important;
+  background: rgba(255, 107, 53, 0.15);
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background: #ff6b35;
+  transition: width 0.3s ease;
+}
+
+.navLink:hover::after {
+  width: 80%;
+}
+
+/* Button Group - Horizontal Layout */
+.buttonGroup {
+  margin-left: 0.5rem;
+}
+
+.buttonWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+.btnCall {
+  background: #ff6b35;
+  color: white !important;
+  border: none;
+  padding: 0.55rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 8px rgba(255, 107, 53, 0.3);
+  white-space: nowrap;
+}
+
+.btnCall:hover {
+  background: #e55a2b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.5);
+  color: white !important;
+}
+
+.btnWhatsapp {
+  background: #25d366;
+  color: white !important;
+  border: none;
+  padding: 0.55rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 8px rgba(37, 211, 102, 0.3);
+  white-space: nowrap;
+}
+
+.btnWhatsapp:hover {
+  background: #20ba5a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.5);
+  color: white !important;
+}
+
+/* Toggle Button - Solid White, Professional */
+.navbarToggler {
+  border: none;
+  padding: 0.5rem 0.65rem;
+  background: white !important;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbarToggler:hover {
+  background: #f8f9fa !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.navbarToggler:focus {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+  outline: none;
+}
+
+.navbarToggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231a1a1a' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  width: 24px;
+  height: 24px;
+  opacity: 1;
+}
+
+/* Hide hamburger menu on desktop, show nav items */
+@media (min-width: 992px) {
+  .navbarToggler {
+    display: none !important;
+  }
+}
+
+/* Force white toggle on mobile/tablet - override any Bootstrap */
+@media (max-width: 991px) {
+  .navbar-toggler.navbarToggler,
+  .navbar .navbar-toggler {
+    background: white !important;
+    border: none !important;
+    color: #1a1a1a !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15) !important;
+  }
+
+  .navbar-toggler.navbarToggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231a1a1a' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  }
+
+  .navbarToggler.togglerOpen {
+    background: #ff6b35 !important;
+    box-shadow: 0 4px 16px rgba(255, 107, 53, 0.4) !important;
+  }
+
+  .navbarToggler.togglerOpen .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  }
+}
+
+/* Menu backdrop - visible when open */
+.menuBackdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 9998;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+@media (max-width: 991px) {
+  .menuBackdrop {
+    display: block;
+  }
+
+  .menuBackdropOpen {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .menuBackdrop {
+    display: none !important;
+  }
+}
+
+.navbarCollapse {
+  margin-top: 0;
+}
+
+/* Force display on large screens */
+@media (min-width: 992px) {
+  .navbarCollapse {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+  }
+
+  /* Ensure all nav items are visible */
+  .navbarNav .nav-item {
+    display: list-item !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .navbarNav .nav-link {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Tablet Styles */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .brandName {
+    font-size: 1.2rem;
+  }
+
+  .brandSubtext {
+    font-size: 0.7rem;
+  }
+
+  .brandIconWrapper {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brandIconWrapper i {
+    font-size: 1.1rem;
+  }
+
+  .navLink {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.5rem !important;
+  }
+
+  .btnCall,
+  .btnWhatsapp {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.75rem;
+    gap: 0.3rem;
+  }
+
+  .buttonWrapper {
+    gap: 0.4rem;
+  }
+}
+
+/* Mobile Menu Styles - Clean Open UI */
+@media (max-width: 991px) {
+  .navbarCustom .container {
+    position: relative;
+    z-index: 10000;
+  }
+
+  .navbarCollapse {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    margin-top: 0.75rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+
+  .navbarCollapse:not(.show) {
+    display: none !important;
+  }
+
+  .navbarCollapse.show {
+    display: block !important;
+    visibility: visible !important;
+    animation: menuSlideIn 0.3s ease-out;
+  }
+
+  @keyframes menuSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .navbarNav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.4rem;
+  }
+
+  .navbarNav .nav-item {
+    animation: itemFadeIn 0.35s ease-out backwards;
+  }
+
+  .navbarNav .nav-item:nth-child(1) { animation-delay: 0.05s; }
+  .navbarNav .nav-item:nth-child(2) { animation-delay: 0.08s; }
+  .navbarNav .nav-item:nth-child(3) { animation-delay: 0.11s; }
+  .navbarNav .nav-item:nth-child(4) { animation-delay: 0.14s; }
+  .navbarNav .nav-item:nth-child(5) { animation-delay: 0.17s; }
+  .navbarNav .nav-item:nth-child(6) { animation-delay: 0.2s; }
+  .navbarNav .nav-item:nth-child(7) { animation-delay: 0.23s; }
+
+  @keyframes itemFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .navLink {
+    margin: 0;
+    padding: 1rem 1.25rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-align: center;
+    color: #1a1a1a !important;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 12px;
+    background: #f8f9fa;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+  }
+
+  .navLink:hover,
+  .navLink:active {
+    background: #ff6b35 !important;
+    color: white !important;
+    transform: scale(1.02);
+    border-color: #e55a2b;
+  }
+
+  .navLink::after {
+    display: none;
+  }
+
+  .buttonGroup {
+    margin-left: 0;
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 2px solid #e9ecef;
+    animation: itemFadeIn 0.35s ease-out 0.25s backwards;
+  }
+
+  .buttonWrapper {
+    flex-direction: row;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .btnCall,
+  .btnWhatsapp {
+    flex: 1;
+    justify-content: center;
+    padding: 1rem 1.25rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: all 0.25s ease;
+  }
+
+  .btnCall {
+    background: linear-gradient(135deg, #ff6b35 0%, #e55a2b 100%);
+    box-shadow: 0 4px 16px rgba(255, 107, 53, 0.35);
+  }
+
+  .btnCall:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.45);
+  }
+
+  .btnWhatsapp {
+    background: linear-gradient(135deg, #25d366 0%, #20ba5a 100%);
+    box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+  }
+
+  .btnWhatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .navbarBrand {
+    gap: 0.5rem;
+  }
+
+  .brandIconWrapper {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brandIconWrapper i {
+    font-size: 1rem;
+  }
+
+  .brandName {
+    font-size: 1.1rem;
+  }
+
+  .brandSubtext {
+    font-size: 0.65rem;
+  }
+
+  .navbarCollapse {
+    left: 0.5rem;
+    right: 0.5rem;
+    padding: 1.25rem;
+  }
+
+  .navLink {
+    font-size: 0.95rem;
+    padding: 0.9rem 1rem !important;
+  }
+
+  .buttonWrapper {
+    flex-direction: column;
+  }
+
+  .btnCall,
+  .btnWhatsapp {
+    flex: none;
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 0.9rem 1rem;
+  }
+}
